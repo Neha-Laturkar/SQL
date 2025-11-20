@@ -1,0 +1,1 @@
+SELECT * from employees WHERE department = 'Sales';
